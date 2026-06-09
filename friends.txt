@@ -1,0 +1,20 @@
+u1 u3 u5 u7 u10 u2 u20  u4 u17 u19
+u2 u1 u4 u6 u8
+u3 u2 u5 u9
+u4 u1 u6 u11 u13
+u5 u2 u3 u8
+u6 u1 u4 u10 u12
+u7 u1 u9 u14
+u8 u2 u5 u13 u15
+u9 u3 u7 u11 u16
+u10 u1 u6 u12
+u11 u4 u9 u17
+u12 u6 u10 u13 u18
+u13 u4 u8 u12
+u14 u7 u15 u19
+u15 u8 u14 u16
+u16 u9 u15 u17 u20
+u17 u11 u16 u18
+u18 u12 u17 u19
+u19 u14 u18 u20
+u20 u16 u19

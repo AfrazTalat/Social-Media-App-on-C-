@@ -1,0 +1,6 @@
+pp1 p1 u2 u7 u9 u10 u1 u11 u12 u13
+pp2 p1 u3 u9 u2 u10 u1 u11 u12 u13
+pp1 p2 u1 u5 u8 u10
+pp1 p3 u1 u5 u8 u9 u11
+pp1 p4 u1 u2 u3 u4 u5 u6 u7 u8 u9 u10 u11 u12 u13 u14 u15 u16
+pp1 p5 u1 u5 u8 u10

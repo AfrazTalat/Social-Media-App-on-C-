@@ -1,0 +1,7 @@
+p1 u4 "Victory is ours!!"
+p1 u7 "Bismillah"
+p2 u2 "Pakistan Zindabad"
+p3 u1 "InshAllah"
+p3 u9 "Insha Allah"
+p4 u1 "Ayo lesss goooo"
+p4 u10 "please share with me :/"

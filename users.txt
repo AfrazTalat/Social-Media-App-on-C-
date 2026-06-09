@@ -1,0 +1,20 @@
+u1 Afraz Talat
+u2 Aurangzeb Ahmed
+u3 Ahmed Sharif
+u4 Asim Munir
+u5 Raheel Shareef
+u6 Asif Gafhoor
+u7 Qazi Faez Isa
+u8 Talha Talat
+u9 Nawaz Sharif
+u10 Imran Khan
+u11 Shehbaz Sharif
+u12 Mohsin Naqvi
+u13 Najam Shethi
+u14 Babar Azam
+u15 Abhinandan
+u16 Indira Gandhi
+u17 Ali Malik
+u18 Mohammad Aurangzeb
+u19 Nouman the Killer
+u20 Shahir Shamshad
